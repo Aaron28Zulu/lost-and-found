@@ -1,90 +1,83 @@
-# Project Sentinel: Item Management System
+# Lost and Found
 
-## 1.0 System Overview
+## Overview
 
-Welcome to Project Sentinel, a full-stack web application engineered for efficient item tracking and management. This system provides a seamless and intuitive interface for users to report, view, and manage items securely. The architecture is built upon a modern technology stack, ensuring scalability, performance, and maintainability. This document has been synthesized by an AI assistant to provide a clear and comprehensive guide to the system.
+Lost and Found is a full-stack web application designed for tracking and managing lost and found items. It provides a simple and intuitive interface for users to report, search for, and manage items.
 
-## 2.0 Technical Architecture
+## Tech Stack
 
-The application is logically separated into a client-side interface and a server-side backend.
+### Frontend
+- **React:** A JavaScript library for building user interfaces.
+- **Vite:** A fast build tool for modern web development.
+- **CSS3:** For styling the application.
 
-### 2.1 Frontend
-- **React:** A declarative JavaScript library for building dynamic user interfaces.
-- **Vite:** A next-generation frontend build tool that provides a significantly faster development experience.
-- **CSS3:** Custom styling for a responsive and visually appealing user experience.
+### Backend
+- **Node.js:** A JavaScript runtime environment.
+- **Express.js:** A web application framework for Node.js.
+- **PostgreSQL:** An open-source relational database.
+- **JSON Web Tokens (JWT):** For secure user authentication.
 
-### 2.2 Backend
-- **Node.js:** A JavaScript runtime for executing server-side code.
-- **Express.js:** A minimal and flexible web application framework for Node.js, used to build the RESTful API.
-- **PostgreSQL:** A powerful, open-source object-relational database system used for data persistence.
-- **JSON Web Tokens (JWT):** For securing API endpoints and managing user authentication.
+## Features
 
-## 3.0 Features
+-   **User Authentication:** Secure registration and login for users.
+-   **Item Management:** Full CRUD (Create, Read, Update, Delete) functionality for items.
+-   **Reporting:** A simple form for users to report lost or found items.
+-   **Protected Routes:** Ensures that only authenticated users can access certain pages.
 
-- **User Authentication:** Secure user registration and login functionality.
-- **Item Management:** Create, Read, Update, and Delete (CRUD) operations for items.
-- **Item Reporting:** A dedicated interface for reporting new items.
-- **Private Routes:** Secure access to specific parts of the application based on user authentication status.
+## Prerequisites
 
-## 4.0 Prerequisites
-
-Before you begin, ensure you have the following installed on your system:
-- [Node.js](https://nodejs.org/) (which includes npm)
+Make sure you have the following software installed on your machine:
+- [Node.js](https://nodejs.org/) (which comes with npm)
 - [PostgreSQL](https://www.postgresql.org/download/)
 
-## 5.0 Installation and Setup
+## Getting Started
 
-Follow these steps to get the application running locally.
+To get a local copy up and running, follow these simple steps.
 
-### 5.1 Backend Setup
+### Backend Setup
 
-1.  **Navigate to the server directory:**
-    ```bash
+1.  Go to the `server` directory:
+    ```sh
     cd server
     ```
-
-2.  **Install dependencies:**
-    ```bash
+2.  Install the dependencies:
+    ```sh
     npm install
     ```
-
-3.  **Set up the database:**
-    - Create a PostgreSQL database.
-    - Create a `.env` file in the `server` directory.
-    - Add your database connection string to the `.env` file:
+3.  Set up your database:
+    - Create a new PostgreSQL database.
+    - In the `server` directory, create a `.env` file.
+    - Add your database connection URL to the `.env` file like this:
       ```
-      DATABASE_URL="postgresql://USER:PASSWORD@HOST:PORT/DATABASE_NAME"
+      DATABASE_URL="postgresql://YOUR_USER:YOUR_PASSWORD@YOUR_HOST:YOUR_PORT/YOUR_DATABASE_NAME"
       ```
 
-### 5.2 Frontend Setup
+### Frontend Setup
 
-1.  **Navigate to the client directory:**
-    ```bash
+1.  Go to the `client` directory:
+    ```sh
     cd client
     ```
-
-2.  **Install dependencies:**
-    ```bash
+2.  Install the dependencies:
+    ```sh
     npm install
     ```
 
-## 6.0 Running the Application
+## Running the Application
 
-### 6.1 Start the Backend Server
+### Start the Backend
 
-From the `server` directory, run:
-```bash
+In the `server` directory, run the following command:
+```sh
 npm start
 ```
-The server will start on the port configured in `server/index.js`.
+The backend server will start on the port specified in `server/index.js`.
 
-### 6.2 Start the Frontend Development Server
+### Start the Frontend
 
-From the `client` directory, run:
-```bash
+In the `client` directory, run the following command:
+```sh
 npm run dev
 ```
-The application will be accessible at the URL provided by Vite (typically `http://localhost:5173`).
+The application will be available at the URL provided by Vite (usually `http://localhost:5173`).
 
----
-*This README was generated by an AI assistant to facilitate understanding and development.*
